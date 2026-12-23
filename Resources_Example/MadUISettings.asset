@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b1400a9a4b67ef49b11a700fe52d949, type: 3}
+  m_Name: MadUISettings
+  m_EditorClassIdentifier: 
+  autoCollection: 0
+  uiContainerPrefab: {fileID: 8145797947241080102, guid: e13d4ac1ae35783499e6e520d63d8085, type: 3}
+  startOnBlackout: 0
+  defaultTransitionTime: 0.5
+  blackoutCanvasPrefab: {fileID: 9024472497964791190, guid: d1f3a98ab2a7c4346aee42c0c5333357, type: 3}
